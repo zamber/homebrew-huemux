@@ -1,10 +1,10 @@
 class Huemux < Formula
   desc "Screen-synced lights for Philips Hue — plain server"
   homepage "https://github.com/zamber/huemux"
-  url "https://github.com/zamber/huemux/releases/download/v0.0.5-alpha.8/huemux-darwin-arm64",
+  url "https://github.com/zamber/huemux/releases/download/v0.0.5-alpha.9/huemux-darwin-arm64",
       using: :nounzip
-  sha256 "439f0eed70cca2e4779e4eb4cb63b7df94da4adb2646418c56add8b6755e0088"
-  version "0.0.5-alpha.8"
+  sha256 "072a8c05592153ced3aacb02320b91be96c6e19433237919473305e36acac5ce"
+  version "0.0.5-alpha.9"
   license "GPL-3.0-or-later"
 
   # The release ships one raw binary per OS/arch. Assets are replaced by
@@ -13,22 +13,22 @@ class Huemux < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/zamber/huemux/releases/download/v0.0.5-alpha.8/huemux-darwin-amd64",
+      url "https://github.com/zamber/huemux/releases/download/v0.0.5-alpha.9/huemux-darwin-amd64",
           using: :nounzip
-      sha256 "149c32d95166aee6ef0cc9dfd524f97d5f0e41338bd2cf71a2a5586c32cc2800"
+      sha256 "de756b0d5744e3e17fa8946593b0ebee1be6fefc02dbb7b1849e3997316bfdb2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/zamber/huemux/releases/download/v0.0.5-alpha.8/huemux-linux-amd64",
+      url "https://github.com/zamber/huemux/releases/download/v0.0.5-alpha.9/huemux-linux-amd64",
           using: :nounzip
-      sha256 "faff34218a49f0cf5e95f87ad85b83fe9249f8621ad4c3909cb2b3ae6efd6c3b"
+      sha256 "201e3cafbf07aee8e5c35aa76a9240621814aed49db9bbc6db03fa207d04138e"
     end
     on_arm do
-      url "https://github.com/zamber/huemux/releases/download/v0.0.5-alpha.8/huemux-linux-arm64",
+      url "https://github.com/zamber/huemux/releases/download/v0.0.5-alpha.9/huemux-linux-arm64",
           using: :nounzip
-      sha256 "8e27b1cca4bb6ff920392209f4731e48d4e0d52fe9dab4593ee5b776cc2a1eab"
+      sha256 "44fef9c76af8bd722a9fe5362f81d424a1ac548b7ec4c9c9cebcc5fbd1f7538d"
     end
   end
 
