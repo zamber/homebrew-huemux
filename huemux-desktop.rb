@@ -1,10 +1,10 @@
 class HuemuxDesktop < Formula
   desc "Screen-synced lights for Philips Hue, in a desktop window"
   homepage "https://github.com/zamber/huemux"
-  url "https://github.com/zamber/huemux/releases/download/v0.0.5-alpha.9/huemux-desktop-darwin-arm64",
+  url "https://github.com/zamber/huemux/releases/download/v0.0.5-alpha.13/huemux-desktop-darwin-arm64",
       using: :nounzip
-  sha256 "8f496ab511566fb53921cbc0cd7f7740bdca93cfa25c03923740998f7d1aaad4"
-  version "0.0.5-alpha.9"
+  sha256 "01c1a5045a7d429c666ef034d035b42ea59a3e2054f7fa6787e1334499ac1a35"
+  version "0.0.5-alpha.13"
   license "GPL-3.0-or-later"
 
   # The release ships one raw binary per OS/arch. Assets are replaced by
@@ -13,22 +13,22 @@ class HuemuxDesktop < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/zamber/huemux/releases/download/v0.0.5-alpha.9/huemux-desktop-darwin-amd64",
+      url "https://github.com/zamber/huemux/releases/download/v0.0.5-alpha.13/huemux-desktop-darwin-amd64",
           using: :nounzip
-      sha256 "2f6959b1fa056b5409148ab12a5baf5a2722e2fdcf3d7c6aea02e998d76d2ef4"
+      sha256 "040241a5d0df0701a198ea0aabc85e2600ac0ebf632dfcc81644047882f87a32"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/zamber/huemux/releases/download/v0.0.5-alpha.9/huemux-desktop-linux-amd64",
+      url "https://github.com/zamber/huemux/releases/download/v0.0.5-alpha.13/huemux-desktop-linux-amd64",
           using: :nounzip
-      sha256 "fb953ced356d21d499659b9aedf7c021c132b772cd870d68d1d24c24f9ec141c"
+      sha256 "af47a69a46450a8736372efb79058541f0810d9e117e320e11c82deefcc59c6b"
     end
     on_arm do
-      url "https://github.com/zamber/huemux/releases/download/v0.0.5-alpha.9/huemux-desktop-linux-arm64",
+      url "https://github.com/zamber/huemux/releases/download/v0.0.5-alpha.13/huemux-desktop-linux-arm64",
           using: :nounzip
-      sha256 "433a29173b84b75cca7c24ac2ab1a38f4270d6e45b9547184b3cb760a829260b"
+      sha256 "bdcbbc62ec2d235a62fcad0e85fc913b9cd2c2f161765d03d2b02d3d6172e1ae"
     end
   end
 
